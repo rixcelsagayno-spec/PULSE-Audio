@@ -1,7 +1,8 @@
-Add PULSE Android APK build workflow
+
 name: PULSE Android APK Build
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -13,3 +14,4 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
