@@ -1,1 +1,15 @@
 Add PULSE Android APK build workflow
+name: PULSE Android APK Build
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
